@@ -14,11 +14,10 @@ SimSo experiments compare Earliest Deadline First and Rate Monotonic scheduling 
 - `Part1_RM.xml` — Rate Monotonic configuration.
 - `Part2_Case1.xml` — First anomaly experiment.
 - `Part2_Case2.xml` — Second anomaly experiment.
-- `proj1_00000000.pdf` — Timeline screenshots and interpretation.
 
 ## Run or reproduce
 
-Open each XML file in SimSo and run one scenario at a time. Compare the scheduling timeline, missed deadlines, and execution events with the technical report.
+Open each XML file in SimSo and run one scenario at a time. Compare the scheduling timeline, missed deadlines, and execution events across the four configurations.
 
 ## Notes
 
